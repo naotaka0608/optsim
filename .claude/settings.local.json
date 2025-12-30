@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(uv:*)",
+      "Bash(. .venv/Scripts/activate)",
+      "Bash(python:*)",
+      "Bash(timeout 5 type:*)",
+      "Bash(ls:*)",
+      "Bash(taskkill /F /FI \"WINDOWTITLE eq main_interactive.py*\")"
+    ]
+  }
+}
